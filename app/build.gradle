@@ -1,11 +1,12 @@
 apply plugin: 'com.android.application'
 
 android {
-    compileSdkVersion 30
+    namespace 'com.jr.poliv.temperatureconverteralpha'
+    compileSdk 34
     defaultConfig {
         applicationId "com.jr.poliv.temperatureconverteralpha"
         minSdkVersion 24
-        targetSdkVersion 30
+        targetSdkVersion 34
         versionName '8'
         versionCode 9
     }
@@ -28,6 +29,12 @@ dependencies {
     implementation 'commons-io:commons-io:2.6'
     implementation 'androidx.legacy:legacy-support-v4:1.0.0'
     implementation 'org.simpleframework:simple-xml:2.7.1'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
 }
 
 
